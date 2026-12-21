@@ -32,7 +32,7 @@
     "@types/youtube": "0.3.0",
     "@typescript-eslint/eslint-plugin": "8.76.0",
     "@typescript-eslint/parser": "8.76.0",
-    "cypress": "16.5.1",
+    "cypress": "16.6.0",
     "cypress-cucumber-steps": "4.0.0",
     "eslint": "10.17.0",
     "eslint-plugin-prettier": "5.5.7",
