@@ -16,7 +16,7 @@
   "dependencies": {
     "preact": "10.29.8",
     "react-youtube": "10.1.0",
-    "youtube-video-id": "1.0.5",
+    "youtube-video-id": "1.0.6",
     "zustand": "5.1.0"
   },
   "devDependencies": {
