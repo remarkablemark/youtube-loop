@@ -17,7 +17,7 @@
     "preact": "10.29.8",
     "react-youtube": "10.1.0",
     "youtube-video-id": "1.0.6",
-    "zustand": "5.1.0"
+    "zustand": "5.1.1"
   },
   "devDependencies": {
     "@badeball/cypress-cucumber-preprocessor": "28.0.1",
